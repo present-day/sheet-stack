@@ -23,6 +23,8 @@
   ],
   "packageManager": "bun@1.4.5",
   "scripts": {
+    "storybook": "storybook dev -p 6006",
+    "storybook:build": "storybook build",
     "build": "tsup",
     "dev": "tsup --watch",
     "prepublishOnly": "bun run build",
@@ -58,6 +60,8 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.5.14",
+    "@storybook/addon-a11y": "11.0.5",
+    "@storybook/react-vite": "11.0.5",
     "@testing-library/react": "16.3.3",
     "@types/node": "26.6.2",
     "@types/react": "19.3.0",
@@ -65,8 +69,10 @@
     "jsdom": "30.1.2",
     "react": "19.3.0",
     "react-dom": "19.3.0",
+    "storybook": "11.0.5",
     "tsup": "8.5.1",
     "typescript": "6.0.3",
+    "vite": "8.4.2",
     "vitest": "4.1.11"
   }
 }
